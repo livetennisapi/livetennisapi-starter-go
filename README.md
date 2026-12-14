@@ -20,7 +20,7 @@ runs the polling counterpart. Its only dependency is a WebSocket library
 > lets you explore the REST endpoints first, but this starter's WebSocket feed
 > still needs ULTRA.
 >
-> Needs **Go 1.23+**.
+> Needs **Go 1.26+**.
 
 ## Run it
 
