@@ -103,8 +103,8 @@ output for that state, not that the feed withheld it. The feed allows at most
 The REST example (`go run . -rest`) calls `GET /matches?status=live` and prints
 each live match's set score and (ULTRA) win probability — poll an endpoint like
 that on an interval for a bot that doesn't need the WebSocket. On a FREE key
-(100 requests/day) poll no faster than every 15 minutes; an always-on dashboard
-should run on BASIC or above.
+(100 requests/day) poll no faster than every 15 minutes. Live scores pushed to
+a site or app belong on ULTRA, which carries the WebSocket feed.
 
 ## Error handling
 
